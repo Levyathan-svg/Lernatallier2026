@@ -67,7 +67,7 @@ Mehr Organisiert arbeiten, Dateien Richtig Speichern
         (Heute habe ich... (50-100 Wörter))
 Heute habe Ich Unity installiert und mein Escape-Game Projekt Erfolgreich Erstellt. Ich habe jedoch nur den Main Character / Player Character implementiert, da es mir schwerfällt die Charaktere ins Spiel rüberzubringen und erfolgreich zu Programmieren. Ich habe Melchis Geholfen die 2 Option in unserem Spiel (Eigene Quiz Frage erstellen) zu machen und zu Erledigen
 
-  ### Planung 13.11.2026
+  ### Planung 20.11.2026
 3 bis 5 klar messbare Arbeitspakete.
 
 - [X] HZ 3 und Teil 1 von HZ 4 Erledigen
@@ -78,3 +78,12 @@ Heute habe Ich Unity installiert und mein Escape-Game Projekt Erfolgreich Erstel
   (Heute habe ich... (50-100 Wörter))
 
      Heute habe ich Das HZ 3 und Teil 1 von HZ 4 erledigt. Danach habe ich an meinem Unity spiel gearbeitet. Ich habe den Bewegungs Programm gemacht und Ich habe ANimationen fürs Laufen hinzugefügt. Das Monster habe ich heute auch auf Piksel gemacht. Ich habe jedoch nicht am französisch quiz gearbeitet, da Melchis die Speicher funktion noch optimieren muss 
+
+  ### Planung 27.11.2026
+3 bis 5 klar messbare Arbeitspakete.
+
+- [X] Präsentation über das Projekt von mir und Melchis nach IPA erledigen
+- [X] In meinem Escape Game Bäume auf der Ganzen Map erstellen
+- [X] Auf Piksel Folgende Dekorationen erstellen: Steine, Büsche, Zäune
+
+  (Heute habe ich... (50-100 Wörter))
