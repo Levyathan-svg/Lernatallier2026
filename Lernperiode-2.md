@@ -82,8 +82,8 @@ Heute habe Ich Unity installiert und mein Escape-Game Projekt Erfolgreich Erstel
   ### Planung 27.11.2026
 3 bis 5 klar messbare Arbeitspakete.
 
-- [X] Präsentation über das Projekt von mir und Melchis nach IPA erledigen
-- [X] In meinem Escape Game Bäume auf der Ganzen Map erstellen
-- [X] Auf Piksel Folgende Dekorationen erstellen: Steine, Büsche, Zäune
+- [] Präsentation über das Projekt von mir und Melchis nach IPA erledigen
+- [] In meinem Escape Game Bäume auf der Ganzen Map erstellen
+- [] Auf Piksel Folgende Dekorationen erstellen: Steine, Büsche, Zäune
 
   (Heute habe ich... (50-100 Wörter))
