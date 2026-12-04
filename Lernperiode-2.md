@@ -93,8 +93,10 @@ Heute habe ich die Präsentation über mein Projekt fertig gemacht. Ich bin wäh
   ### Planung 04.12.2026
 3 bis 5 klar messbare Arbeitspakete.
 
-- [] In meinem Horror Escape Game eine Falle hinzufügen, die das Monster ablenkt
-- [] In meinem Horror Escape Game den Background sound, Jumpscare sound und Escape Sound hinzufügen
-- [] In meinem Horror Escape Game die Map dunkler machen, damit es so aussieht als ob es nacht währe
+- [X] In meinem Horror Escape Game eine Falle hinzufügen, die das Monster ablenkt
+- [X] In meinem Horror Escape Game den Background sound, Jumpscare sound und Escape Sound hinzufügen
+- [X] In meinem Horror Escape Game die Map dunkler machen, damit es so aussieht als ob es nacht währe
 
   (Heute habe ich... (50-100 Wörter))
+
+Heute habe ich in meinem Horror Escape Game eine Falle für das monster hinzugefügt, welches das monster für 15s ablenkt. Ich habe die letzten Sounds noch hinzugefügt und die map etwas dunkler gemacht
