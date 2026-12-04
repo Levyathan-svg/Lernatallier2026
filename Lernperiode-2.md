@@ -89,3 +89,12 @@ Heute habe Ich Unity installiert und mein Escape-Game Projekt Erfolgreich Erstel
   (Heute habe ich... (50-100 Wörter))
 
 Heute habe ich die Präsentation über mein Projekt fertig gemacht. Ich bin währendessen nach dem IPA vorgegangen. Ich habe auch Bäume auf meiner Ganzen map verteilt und ich habe Steine, Zäune, Büsche, mehr Bäume und andere Dekorationen hinzugefügt. Ich habe auch noch eine Map Border hinzugefügt
+
+  ### Planung 04.12.2026
+3 bis 5 klar messbare Arbeitspakete.
+
+- [] In meinem Horror Escape Game eine Falle hinzufügen, die das Monster ablenkt
+- [] In meinem Horror Escape Game den Background sound, Jumpscare sound und Escape Sound hinzufügen
+- [] In meinem Horror Escape Game die Map dunkler machen, damit es so aussieht als ob es nacht währe
+
+  (Heute habe ich... (50-100 Wörter))
