@@ -104,9 +104,11 @@ Heute habe ich in meinem Horror Escape Game eine Falle für das monster hinzugef
   ### Planung 11.12.2026
 3 bis 5 klar messbare Arbeitspakete.
 
-- []  Bei Modul 162 Alle Missionen in Handlungsziel 3 Repetieren
-- []  Bei Modul 162 Alle Missionen in Handlungsziel 4 Repetieren
-- []  Bei Modul 162 Alle Missionen in Handlungsziel 5 Repetieren
-- []  Bei Modul 162 Alle Missionen in Handlungsziel 6 Repetieren
+- [X]  Bei Modul 162 Alle Missionen in Handlungsziel 3 Repetieren
+- [X]  Bei Modul 162 Alle Missionen in Handlungsziel 4 Repetieren
+- [X]  Bei Modul 162 Alle Missionen in Handlungsziel 5 Repetieren
+- [X]  Bei Modul 162 Alle Missionen in Handlungsziel 6 Repetieren
 
   (Heute habe ich... (50-100 Wörter))
+
+Heute habe ich in dem Modul 162 die Handlungsziele die Ich Repetieren wollte repetiert und habe mich somit dann auch auf die Prüfung am Dienstag vorbereitet. Auch habe ich im Modul 117 eine Mission erledigt
