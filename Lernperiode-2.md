@@ -100,3 +100,13 @@ Heute habe ich die Präsentation über mein Projekt fertig gemacht. Ich bin wäh
   (Heute habe ich... (50-100 Wörter))
 
 Heute habe ich in meinem Horror Escape Game eine Falle für das monster hinzugefügt, welches das monster für 15s ablenkt. Ich habe die letzten Sounds noch hinzugefügt und die map etwas dunkler gemacht
+
+  ### Planung 11.12.2026
+3 bis 5 klar messbare Arbeitspakete.
+
+- []  Bei Modul 162 Alle Missionen in Handlungsziel 3 Repetieren
+- []  Bei Modul 162 Alle Missionen in Handlungsziel 4 Repetieren
+- []  Bei Modul 162 Alle Missionen in Handlungsziel 5 Repetieren
+- []  Bei Modul 162 Alle Missionen in Handlungsziel 6 Repetieren
+
+  (Heute habe ich... (50-100 Wörter))
